@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+
+    <application
+        android:name=".ByteMeApp"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:networkSecurityConfig="@xml/network_security_config"
+        android:icon="@mipmap/logo"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/logo"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.ByteMe"
+        tools:targetApi="36">
+
+        <activity
+            android:name=".SplashScreen"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".MainActivity"
+            android:exported="false" />
+        <activity
+            android:name=".IpConfig"
+            android:exported="false" />
+        <activity
+            android:name=".Ping"
+            android:exported="false" />
+        <activity
+            android:name=".Tracert"
+            android:exported="false" />
+        <activity
+            android:name=".PortSorgula"
+            android:exported="false" />
+        <activity
+            android:name=".PortScanner"
+            android:exported="false" />
+        <activity
+            android:name=".IpCalc"
+            android:exported="false" />
+        <activity
+            android:name=".dnslookup.DnsLookup"
+            android:exported="false" />
+        <activity
+            android:name=".settings.SettingsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".myip.MyIp"
+            android:exported="false" />
+        <activity
+            android:name=".whois.Whois"
+            android:exported="false" />
+        <activity
+            android:name=".httpheaders.HttpHeaders"
+            android:exported="false" />
+        <activity
+            android:name=".wifiinfo.WifiInfoActivity"
+            android:exported="false" />
+    </application>
+
+</manifest>

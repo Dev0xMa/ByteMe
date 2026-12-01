@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AppTheme.Dark" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
+        <item name="colorAccent">@color/colorAccent</item>
+        <item name="android:colorBackground">@color/colorBackground</item>
+        <item name="android:colorButtonNormal">@color/buttonBackgroundPrimary</item>
+        <item name="android:colorControlHighlight">@color/colorAccent</item>
+        <item name="android:textColor">@color/colorTextPrimary</item>
+        <item name="android:textColorSecondary">@color/colorTextSecondary</item>
+    </style>
+
+    <style name="Button.Primary.Dark" parent="Widget.AppCompat.Button">
+        <item name="background">@drawable/rounded_button</item>
+        <item name="android:backgroundTint">@color/buttonBackgroundPrimary</item>
+        <item name="android:textColor">@color/colorTextOnPrimary</item>
+        <item name="cornerRadius">8dp</item>
+        <item name="android:elevation">4dp</item>
+        <item name="android:padding">12dp</item>
+    </style>
+
+    <style name="Button.Accent.Dark" parent="Widget.AppCompat.Button">
+        <item name="background">@drawable/rounded_button</item>
+        <item name="android:backgroundTint">@color/buttonBackgroundAccent</item>
+        <item name="android:textColor">@color/colorTextOnAccent</item>
+        <item name="cornerRadius">8dp</item>
+        <item name="android:elevation">4dp</item>
+        <item name="android:padding">12dp</item>
+    </style>
+
+    <style name="Button.Disabled.Dark" parent="Widget.AppCompat.Button">
+        <item name="background">@drawable/rounded_button</item>
+        <item name="android:backgroundTint">@color/buttonBackgroundDisabled</item>
+        <item name="android:textColor">@color/colorTextSecondary</item>
+        <item name="cornerRadius">8dp</item>
+        <item name="android:elevation">0dp</item>
+        <item name="android:padding">12dp</item>
+    </style>
+
+    <style name="CardViewStyle.Dark">
+        <item name="cardBackgroundColor">@color/colorCardBackground</item>
+        <item name="cardCornerRadius">14dp</item>
+        <item name="cardElevation">1dp</item>
+    </style>
+
+    <style name="ToolbarStyle.Dark">
+        <item name="android:background">@color/colorPrimary</item>
+        <item name="android:titleTextColor">@color/colorTextOnPrimary</item>
+        <item name="android:subtitleTextColor">@color/colorTextOnPrimary</item>
+    </style>
+
+    <style name="TextView.Default.Dark" parent="Widget.AppCompat.TextView">
+        <item name="cornerRadius">8dp</item>
+        <item name="android:textColor">@color/colorTextOnPrimary</item>
+        <item name="android:elevation">0dp</item>
+        <item name="android:padding">14dp</item>
+        <item name="android:background">@drawable/edtxt_style</item>
+    </style>
+
+    <style name="Spiiner.Default.Dark" parent="Widget.AppCompat.Spinner">
+        <item name="cornerRadius">8dp</item>
+        <item name="android:textColor">@color/colorTextOnPrimary</item>
+        <item name="android:elevation">0dp</item>
+        <item name="android:padding">12dp</item>
+        <item name="android:background">@drawable/spinner_style</item>
+        <item name="android:textSize">14sp</item>
+        <item name="minHeight">35dp</item>
+    </style>
+</resources>

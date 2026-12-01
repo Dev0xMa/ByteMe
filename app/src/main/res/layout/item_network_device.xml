@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingHorizontal="12dp"
+    android:paddingVertical="10dp">
+
+    <app.byteme.fontawesome.Fontawesome_solid
+        android:id="@+id/scanDeviceIcon"
+        android:layout_width="36dp"
+        android:layout_height="36dp"
+        android:background="@drawable/bg_icon_tile"
+        android:gravity="center"
+        android:text="&#xf108;"
+        android:textColor="@color/colorPrimary"
+        android:textSize="16sp" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/scanIpDevice"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/colorTextPrimary"
+            android:textSize="15sp"
+            tools:text="LAPTOP-EXAMPLE" />
+
+        <TextView
+            android:id="@+id/scanIpAddress"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="monospace"
+            android:textColor="@color/colorTextSecondary"
+            android:textIsSelectable="true"
+            android:textSize="13sp"
+            tools:text="192.168.1.20" />
+
+        <TextView
+            android:id="@+id/scanMacAddress"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="monospace"
+            android:textColor="@color/colorTextSecondary"
+            android:textIsSelectable="true"
+            android:textSize="12sp"
+            tools:text="A8:5E:45:12:34:56" />
+    </LinearLayout>
+</LinearLayout>

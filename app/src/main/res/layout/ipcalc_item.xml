@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    style="@style/CardViewStyle">
+
+    <TableLayout
+        android:id="@+id/ipcalcTable"
+        android:shrinkColumns="0,2"
+        android:stretchColumns="2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="10dp">
+        <TableRow android:layout_marginTop="3dp" android:layout_marginBottom="3dp">
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/label_ip_address"
+                android:textColor="@color/colorTextPrimary"/>
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text=":"
+                android:layout_marginStart="8dp"
+                android:textColor="@color/colorTextPrimary" />
+            <TextView
+                android:id="@+id/calcIp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                tools:hint="IP"
+                android:layout_marginStart="8dp"
+                android:textColor="@color/colorTextPrimary" />
+        </TableRow>
+        <TableRow android:layout_marginTop="3dp" android:layout_marginBottom="3dp">
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/label_network_address"
+                android:textColor="@color/colorTextPrimary" />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text=":"
+                android:layout_marginStart="8dp"
+                android:textColor="@color/colorTextPrimary" />
+            <TextView
+                android:id="@+id/calcnetwork"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                tools:hint="Network Address"
+                android:layout_marginStart="8dp"
+                android:textColor="@color/colorTextPrimary" />
+        </TableRow>
+        <TableRow android:layout_marginTop="3dp" android:layout_marginBottom="3dp">
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/label_broadcast_address"
+                android:textColor="@color/colorTextPrimary" />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text=":"
+                android:layout_marginStart="8dp"
+                android:textColor="@color/colorTextPrimary" />
+            <TextView
+                android:id="@+id/calcbroadcast"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                tools:hint="Broadcast Address"
+                android:layout_marginStart="8dp"
+                android:textColor="@color/colorTextPrimary" />
+        </TableRow>
+        <TableRow android:layout_marginTop="3dp" android:layout_marginBottom="3dp">
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/label_ip_range"
+                android:textColor="@color/colorTextPrimary" />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text=":"
+                android:layout_marginStart="8dp"
+                android:textColor="@color/colorTextPrimary" />
+            <TextView
+                android:id="@+id/calcIprange"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                tools:hint="Available IP Range"
+                android:layout_marginStart="8dp"
+                android:textColor="@color/colorTextPrimary" />
+        </TableRow>
+        <TableRow android:layout_marginTop="3dp" android:layout_marginBottom="3dp">
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/label_subnet_mask"
+                android:textColor="@color/colorTextPrimary" />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text=":"
+                android:layout_marginStart="8dp"
+                android:textColor="@color/colorTextPrimary" />
+            <TextView
+                android:id="@+id/calcSubnet"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                tools:hint="Subnet Mask"
+                android:layout_marginStart="8dp"
+                android:textColor="@color/colorTextPrimary" />
+        </TableRow>
+        <TableRow android:layout_marginTop="3dp" android:layout_marginBottom="3dp">
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/label_total_hosts"
+                android:textColor="@color/colorTextPrimary" />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text=":"
+                android:layout_marginStart="8dp"
+                android:textColor="@color/colorTextPrimary" />
+            <TextView
+                android:id="@+id/calcHost"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                tools:hint="Hosts"
+                android:layout_marginStart="8dp"
+                android:textColor="@color/colorTextPrimary" />
+        </TableRow>
+
+    </TableLayout>
+
+</androidx.cardview.widget.CardView>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="colorPrimary">#1e88e5</color>
+    <color name="colorPrimaryDark">#1565c0</color>
+    <color name="colorAccent">#ff5722</color>
+    <color name="colorSuccess">#0acc95</color>
+    <color name="colorGray">#ced4da</color>
+    <color name="colorWarning">#F44336</color>
+
+    <color name="colorBackground">#f3f6f9</color>
+    <color name="colorSurface">#ffffff</color>
+    <color name="colorCardBackground">#ffffff</color>
+
+    <color name="colorTextPrimary">#212121</color>
+    <color name="colorTextSecondary">#757575</color>
+    <color name="colorTextOnPrimary">#ffffff</color>
+    <color name="colorTextOnAccent">#ffffff</color>
+
+    <color name="buttonBackgroundPrimary">#1e88e5</color>
+    <color name="buttonBackgroundAccent">#ff5722</color>
+    <color name="buttonBackgroundDisabled">#e0e0e0</color>
+
+    <color name="colorBorder">#e0e0e0</color>
+    <color name="colorDivider">#eeeeee</color>
+
+    <color name="statusOk">#2E7D32</color>
+    <color name="statusBad">#C62828</color>
+
+    <color name="iconTile">#E3F0FC</color>
+    <color name="surfaceSoft">#EAF0F6</color>
+    <color name="statusWarn">#A15C00</color>
+    <color name="statusOkBg">#E3F3E5</color>
+    <color name="statusWarnBg">#FFF0D6</color>
+    <color name="statusBadBg">#FCE6E6</color>
+</resources>

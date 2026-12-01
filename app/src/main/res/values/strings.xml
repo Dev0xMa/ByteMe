@@ -1,0 +1,227 @@
+<resources>
+    <string name="app_name" translatable="false">ByteMe</string>
+
+    <string name="action_ok">OK</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_stop">Stop</string>
+
+    <string name="menu_scan_network">Scan Network</string>
+    <string name="menu_ping">Ping</string>
+    <string name="menu_traceroute">Traceroute</string>
+    <string name="menu_check_port">Check Port</string>
+    <string name="menu_port_scanner">Port Scanner</string>
+    <string name="menu_ip_calculator">IP Calculator</string>
+    <string name="menu_dns_lookup">DNS Lookup</string>
+    <string name="menu_my_ip">What is my IP</string>
+    <string name="gauge_ram">RAM</string>
+    <string name="gauge_disk">Disk</string>
+    <string name="gauge_battery">Battery</string>
+    <string name="label_device">Device</string>
+    <string name="label_device_name">Device Name</string>
+    <string name="label_device_model">Device Model</string>
+    <string name="label_system">System</string>
+    <string name="label_clock">Time</string>
+    <string name="label_uptime">Uptime</string>
+    <string name="label_country">Country</string>
+    <string name="value_android_version">Android %1$s</string>
+    <string name="value_uptime">%1$d day(s) %2$02d:%3$02d:%4$02d</string>
+    <string name="value_unknown">Unknown</string>
+    <string name="value_not_available">Not available</string>
+
+    <string name="label_ip_address">IP Address</string>
+    <string name="label_device_ip">Device IP</string>
+    <string name="label_mac_address">MAC Address</string>
+    <string name="label_address">Address</string>
+    <string name="label_duration">Time</string>
+    <string name="label_bytes">Bytes</string>
+    <string name="label_icmp_seq" translatable="false">icmp_seq</string>
+    <string name="label_ttl" translatable="false">TTL</string>
+    <string name="label_hop">Hop</string>
+    <string name="hop_number">Hop %1$d</string>
+
+    <string name="hint_ip_address">IP address</string>
+    <string name="hint_ip_or_domain">IP address or domain</string>
+    <string name="hint_domain">Domain (e.g. google.com)</string>
+    <string name="hint_port">Port</string>
+    <string name="hint_start_port">Start port</string>
+    <string name="hint_end_port">End port</string>
+    <string name="result_placeholder">The result will appear here</string>
+
+    <string name="btn_scan_network">Scan Network</string>
+    <string name="btn_ping_start">Start Ping</string>
+    <string name="btn_ping_stop">Stop Ping</string>
+    <string name="btn_traceroute">Traceroute</string>
+    <string name="btn_check_port">Check Port</string>
+    <string name="btn_scan_ports">Scan Ports</string>
+    <string name="btn_calculate">Calculate</string>
+    <string name="btn_dns_lookup">DNS Lookup</string>
+
+    <string name="title_error">Error</string>
+    <string name="title_invalid_input">Invalid Input</string>
+    <string name="title_invalid_port">Invalid Port</string>
+    <string name="title_invalid_timeout">Invalid Timeout</string>
+    <string name="title_invalid_limit">Invalid Limit</string>
+    <string name="title_no_wifi">No Wi-Fi Connection</string>
+    <string name="title_ping_completed">Ping Completed</string>
+    <string name="title_ping_stopped">Ping Stopped</string>
+    <string name="title_no_active_ping">No Active Ping</string>
+
+    <string name="error_invalid_ip">Please enter a valid IP address.</string>
+    <string name="error_invalid_ipv4">Please enter a valid IPv4 address.</string>
+    <string name="error_invalid_ip_or_domain">Please enter a valid IP address or domain.</string>
+    <string name="error_invalid_domain">Please enter a valid domain.</string>
+    <string name="error_invalid_ip_or_mask">Invalid IP address or subnet mask.</string>
+    <string name="error_invalid_port">Please enter a port number between 1 and 65535.</string>
+    <string name="error_invalid_port_range">Please enter a valid port range (1-65535).</string>
+    <string name="error_range_too_large">You can scan at most %1$d ports at a time.</string>
+    <string name="error_invalid_timeout">Please enter a positive timeout value.</string>
+    <string name="error_invalid_limit">Please enter a limit between 1 and 1000.</string>
+    <string name="error_no_internet">Please check your internet connection.</string>
+    <string name="error_unknown">An unknown error occurred.</string>
+    <string name="error_with_message">Error: %1$s</string>
+
+    <string name="scan_this_device">%1$s (this device)</string>
+    <string name="scan_no_devices">No devices found on this network.</string>
+    <string name="msg_no_wifi">Network scan works on Wi-Fi only. Please connect to a Wi-Fi network and try again.</string>
+
+    <string name="label_ping_target">IP, ROUTER OR DOMAIN</string>
+    <string name="label_timeout_ms">TIMEOUT (ms)</string>
+    <string name="label_limit">LIMIT</string>
+    <string name="label_unlimited">Unlimited</string>
+    <string name="ping_timed_out">Timed out</string>
+    <string name="ping_failed">Failed</string>
+    <string name="msg_ping_completed">Ping completed.</string>
+    <string name="msg_ping_stopped">Ping has been stopped.</string>
+    <string name="msg_no_active_ping">There is no active ping right now.</string>
+
+    <string name="msg_traceroute_reached">Traceroute completed: target reached</string>
+    <string name="msg_traceroute_completed">Traceroute completed</string>
+    <string name="traceroute_no_reply">No reply</string>
+    <string name="msg_traceroute_failed">Traceroute failed: %1$s</string>
+
+    <string name="msg_checking">Checking…</string>
+    <string name="portcheck_not_configured">The port check service is not configured in this build.</string>
+    <string name="portcheck_unreachable">Could not reach the port check service. Please check your internet connection.</string>
+    <string name="portcheck_rate_limited">Too many requests. Please wait a minute and try again.</string>
+    <string name="portcheck_private_address">Local network addresses cannot be checked from the internet.</string>
+    <string name="portcheck_port_not_allowed">This port cannot be checked.</string>
+    <string name="port_open">Port %1$d is open</string>
+    <string name="port_closed">Port %1$d is closed</string>
+    <string name="scan_started">Scanning %1$d port(s) on %2$s in random order…</string>
+    <string name="scan_completed">The port scan is complete.</string>
+    <string name="scan_no_open_ports">No open ports found.</string>
+    <string name="scan_open_ports">Open ports: %1$s</string>
+
+    <string name="label_network_address">Network Address</string>
+    <string name="label_broadcast_address">Broadcast Address</string>
+    <string name="label_ip_range">Usable IP Range</string>
+    <string name="label_subnet_mask">Subnet Mask</string>
+    <string name="label_total_hosts">Total Hosts</string>
+
+    <string name="dns_failed">DNS query failed: %1$s</string>
+
+    <string name="settings_title">Settings</string>
+    <string name="settings_theme">Theme</string>
+    <string name="settings_theme_system">System default</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_language_english" translatable="false">English</string>
+    <string name="settings_language_turkish" translatable="false">Türkçe</string>
+    <string name="settings_version">ByteMe version %1$s</string>
+
+    <string name="myip_public_ip">Public IP</string>
+    <string name="myip_ip_version">IP Version</string>
+    <string name="myip_isp">ISP</string>
+    <string name="myip_asn" translatable="false">ASN</string>
+    <string name="myip_region">Region</string>
+    <string name="myip_city">City</string>
+    <string name="myip_timezone">Time Zone</string>
+    <string name="myip_local_ip">Local IP</string>
+    <string name="myip_unreachable">Could not reach the service. Please check your internet connection.</string>
+    <string name="myip_hint">Tap the public IP to copy it. Location is an estimate based on the IP address.</string>
+    <string name="btn_refresh">Refresh</string>
+    <string name="msg_copied">Copied</string>
+
+    <string name="menu_whois">Whois</string>
+    <string name="btn_whois">Look up</string>
+    <string name="whois_source">Source: %1$s</string>
+    <string name="whois_failed">Whois lookup failed. Please check the name and your internet connection.</string>
+    <string name="whois_result">Result</string>
+    <string name="whois_no_summary">No summary fields found. See the raw output below.</string>
+    <string name="whois_show_raw">Show raw output</string>
+    <string name="whois_hide_raw">Hide raw output</string>
+    <string name="whois_domain">Domain</string>
+    <string name="whois_registrar">Registrar</string>
+    <string name="whois_created">Registered</string>
+    <string name="whois_updated">Updated</string>
+    <string name="whois_expires">Expires</string>
+    <string name="whois_status">Status</string>
+    <string name="whois_name_servers">Name Servers</string>
+    <string name="whois_network">Network Name</string>
+    <string name="whois_range">Address Range</string>
+    <string name="whois_organization">Organization</string>
+    <string name="whois_handle">Handle</string>
+
+    <string name="menu_http_headers">HTTP Headers</string>
+    <string name="btn_check_headers">Check Headers</string>
+    <string name="hint_url">Address (e.g. example.com)</string>
+    <string name="error_invalid_url">Please enter a valid web address.</string>
+    <string name="http_failed">Request failed: %1$s</string>
+    <string name="http_redirects">Redirects</string>
+    <string name="http_final">Final address</string>
+    <string name="http_response">Response</string>
+    <string name="http_status">Status</string>
+    <string name="http_protocol">Protocol</string>
+    <string name="http_time">Response time</string>
+    <string name="value_ms">%1$d ms</string>
+    <string name="http_security">Security headers</string>
+    <string name="http_present">Present</string>
+    <string name="http_missing">Missing</string>
+    <string name="http_headers">All headers</string>
+
+    <string name="menu_wifi_info">Wi-Fi Info</string>
+    <string name="wifi_not_connected">Not connected to a Wi-Fi network.</string>
+    <string name="wifi_need_permission">Android shows the network name (SSID) only with location permission. It is used for nothing else and nothing leaves your phone.</string>
+    <string name="wifi_need_location">Turn on Location in your phone settings to see the network name (SSID).</string>
+    <string name="wifi_grant_permission">Allow</string>
+    <string name="wifi_ssid">Network name (SSID)</string>
+    <string name="wifi_bssid">Access point (BSSID)</string>
+    <string name="wifi_signal">Signal</string>
+    <string name="wifi_signal_value">%1$d dBm (%2$d%%)</string>
+    <string name="wifi_link_speed">Link speed</string>
+    <string name="wifi_mbps">%1$d Mbps</string>
+    <string name="wifi_band">Band</string>
+    <string name="wifi_channel">Channel</string>
+    <string name="wifi_standard">Wi-Fi standard</string>
+    <string name="wifi_gateway">Gateway</string>
+    <string name="wifi_dns">DNS servers</string>
+
+    <string name="history_title">History and favorites</string>
+    <string name="history_empty">No saved queries yet. Successful queries appear here.</string>
+    <string name="history_manage">Manage history…</string>
+    <string name="history_clear">Clear history</string>
+    <string name="history_use">Use</string>
+    <string name="history_favorite">Add to favorites</string>
+    <string name="history_unfavorite">Remove from favorites</string>
+    <string name="history_delete">Delete</string>
+    <string name="action_close">Close</string>
+
+    <string name="home_group_network">My network</string>
+    <string name="home_group_test">Connection tests</string>
+    <string name="home_group_lookup">Lookups</string>
+    <string name="home_group_tools">Tools</string>
+    <string name="home_public_ip">Your public IP</string>
+    <string name="home_public_ip_loading">Checking…</string>
+    <string name="home_public_ip_failed">Tap to check again</string>
+    <string name="ping_avg">Average</string>
+    <string name="ping_loss">Packet loss</string>
+    <string name="ping_no_reply">No reply</string>
+    <string name="ping_loss_value">%1$d%%</string>
+    <string name="ping_row_detail">TTL %1$s · %2$s bytes</string>
+    <string name="scan_this_ip">This device\'s IP</string>
+    <string name="scan_network_range">Network: %1$s0/24</string>
+    <string name="scan_wifi_needed">Not connected to Wi-Fi</string>
+    <string name="scan_found">Devices found: %1$d</string>
+    <string name="trace_hops">Hops: %1$d</string>
+</resources>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="colorPrimary">#2196f3</color>
+    <color name="colorPrimaryDark">#1565c0</color>
+    <color name="colorAccent">#ff9800</color>
+    <color name="colorSuccess">#067a59</color>
+    <color name="colorGray">#545b62</color>
+
+    <color name="colorBackground">#121212</color>
+    <color name="colorSurface">#1e1e1e</color>
+    <color name="colorCardBackground">#1f1f1f</color>
+
+    <color name="colorTextPrimary">#ffffff</color>
+    <color name="colorTextSecondary">#bdbdbd</color>
+    <color name="colorTextOnPrimary">#ffffff</color>
+    <color name="colorTextOnAccent">#ffffff</color>
+
+    <color name="buttonBackgroundPrimary">#2196f3</color>
+    <color name="buttonBackgroundAccent">#ff9800</color>
+    <color name="buttonBackgroundDisabled">#424242</color>
+
+    <color name="colorBorder">#424242</color>
+    <color name="colorDivider">#2e2e2e</color>
+
+    <color name="statusOk">#66BB6A</color>
+    <color name="statusBad">#EF5350</color>
+
+    <color name="iconTile">#17324D</color>
+    <color name="surfaceSoft">#262A2F</color>
+    <color name="statusWarn">#FFB74D</color>
+    <color name="statusOkBg">#1E3922</color>
+    <color name="statusWarnBg">#3D2E12</color>
+    <color name="statusBadBg">#401E1E</color>
+</resources>
